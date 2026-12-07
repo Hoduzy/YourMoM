@@ -1,0 +1,31 @@
+{
+  "name": "wobbly-battle-simulator",
+  "version": "1.0.0",
+  "description": "Physics-based wobbly ragdoll battle simulator (Three.js + Rapier)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:sim": "node scripts/sim-test.mjs all"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hoduzy/YourMoM.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hoduzy/YourMoM/issues"
+  },
+  "homepage": "https://github.com/Hoduzy/YourMoM#readme",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "lil-gui": "^0.21.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "private": true
+}
